@@ -45,3 +45,7 @@ const bowFaerdhinen: Item = {
 };
 
 const roadmap = [bowFaerdhinen, archersRing, necklaceofAnguish, barrowsGloves];
+
+export function canBuy(price: number, cash: number) {
+  return cash >= price;
+}
